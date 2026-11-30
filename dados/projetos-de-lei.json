@@ -1,14 +1,58 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-25T16:04:26Z",
+ "geradoEm": "2026-11-30T13:37:43Z",
  "fonte": "https://www.cmbh.mg.gov.br",
  "totais": {
-  "tramitando": 32,
+  "tramitando": 33,
   "operacoesCredito": 17,
-  "fichas": 44
+  "fichas": 45
  },
  "erros": [],
  "projetos": [
+  {
+   "idCamara": "2c907f76a10b76cd01a1ace1072f0348",
+   "chave": "PL 998/2026",
+   "numero": 998,
+   "ano": 2026,
+   "ementa": "Institui a Polícia Municipal de Belo Horizonte.",
+   "assunto": "Criação, administração direta, organização administrativa, alteração, denominação, Guarda Municipal, uniforme, arma, função pública, comunidade, proteção, bem público, prestação de serviço, serviço público, instalação, padronização, competência, curso, formação profissional, controle, [ Polícia Municipal de Belo Horizonte. Guarda Civil Municipal de Belo Horizonte. GCMBH. Policiamento ostensivo. Policiamento comunitário. Acreditação periódica ].",
+   "autoria": "Executivo: Mensagem nº 33, de 04/11/2026",
+   "mensagem": "33/2026",
+   "publicadoEm": "2026-11-25",
+   "estado": "TRAMITANDO",
+   "situacao": "Primeiro turno",
+   "comissaoAtual": "Comissão de Legislação e Justiça",
+   "faseAtual": "Apreciação pela Comissão/Mesa",
+   "prazoComissao": "2026-12-22",
+   "quorum": "maioria dos membros da Câmara (21)",
+   "emendas": "Não há",
+   "operacaoCredito": false,
+   "leiResultante": null,
+   "sancionadaEm": null,
+   "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/998/2026",
+   "eventos": [
+    {
+     "fase": "Autuação",
+     "orgao": null,
+     "documento": "Inicial",
+     "data": "2026-11-25"
+    },
+    {
+     "fase": "Autuação",
+     "orgao": null,
+     "documento": "Instrução",
+     "data": "2026-11-25"
+    },
+    {
+     "fase": "Autuação",
+     "orgao": null,
+     "documento": "Despacho de recebimento",
+     "data": "2026-11-25"
+    }
+   ],
+   "assinaturaEventos": "185e0be717f3ef214ba0bc19d69ee239db4ddb2d",
+   "emTramitacao": true
+  },
   {
    "idCamara": "2c907f76a10b76cd01a1d6129cce3be7",
    "chave": "PL 995/2026",
@@ -341,9 +385,9 @@
    "publicadoEm": "2026-10-26",
    "estado": "TRAMITANDO",
    "situacao": "Turno único",
-   "comissaoAtual": "Comissão de Orçamento e Finanças Públicas",
-   "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-12-22",
+   "comissaoAtual": null,
+   "faseAtual": "Apreciação em Plenário",
+   "prazoComissao": null,
    "quorum": "maioria dos presentes",
    "emendas": "Exibir emendas relacionadas",
    "operacaoCredito": false,
@@ -404,9 +448,21 @@
      "orgao": "Comissão de Orçamento e Finanças Públicas",
      "documento": "Comissão de Orçamento e Finanças - Designação de relatoria: vereadora Marilda Portela - Turno único",
      "data": "2026-11-11"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Relatoria: vereadora Marilda Portela - Parecer inicial",
+     "data": "2026-11-26"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Aprovação do parecer - Concluso em turno único",
+     "data": "2026-11-27"
     }
    ],
-   "assinaturaEventos": "ca1c52bba15e7ddde92c9935404df979c0c1b14a",
+   "assinaturaEventos": "c103e2f4b7728298530c685849119dc49ae18e02",
    "emTramitacao": true
   },
   {
@@ -421,9 +477,9 @@
    "publicadoEm": "2026-10-26",
    "estado": "TRAMITANDO",
    "situacao": "Turno único",
-   "comissaoAtual": "Comissão de Orçamento e Finanças Públicas",
-   "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-12-22",
+   "comissaoAtual": null,
+   "faseAtual": "Apreciação em Plenário",
+   "prazoComissao": null,
    "quorum": "maioria dos presentes",
    "emendas": "Exibir emendas relacionadas",
    "operacaoCredito": false,
@@ -490,9 +546,33 @@
      "orgao": "Comissão de Orçamento e Finanças Públicas",
      "documento": "Comissão de Orçamento e Finanças - Designação de relatoria: vereadora Marilda Portela e vereador Diego Sanches - Turno único",
      "data": "2026-11-11"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Relatoria: vereadora Marilda Portela - Parecer inicial",
+     "data": "2026-11-26"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Relatoria: vereador Diego Sanches - Parecer inicial",
+     "data": "2026-11-26"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Aprovação do parecer de relatoria do vereador Diego Sanches - Turno único",
+     "data": "2026-11-27"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Aprovação do parecer de relatoria da vereadora Marilda Portela - Concluso em turno único",
+     "data": "2026-11-27"
     }
    ],
-   "assinaturaEventos": "a9cbd790fe12434c4b6fbce878c1bc3e42da2feb",
+   "assinaturaEventos": "eede7a3c2e38b6fcf17494e78c9f9e3393354a35",
    "emTramitacao": true
   },
   {
@@ -872,9 +952,15 @@
      "orgao": "Comissão de Legislação e Justiça",
      "documento": "Comissão de Legislação e Justiça - Aprovação do parecer - Primeiro turno",
      "data": "2026-11-24"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Administração Pública e Segurança Pública",
+     "documento": "Comissão de Administração Pública - Designação de relatoria: vereador Helton Junior - Primeiro turno",
+     "data": "2026-11-26"
     }
    ],
-   "assinaturaEventos": "6c570755806316bcf34f386a65af4f6370640fbc",
+   "assinaturaEventos": "4fd4f96c243f689d1ac92718d6ca44e4c1ac05d2",
    "emTramitacao": true
   },
   {
@@ -889,9 +975,9 @@
    "publicadoEm": "2026-09-11",
    "estado": "TRAMITANDO",
    "situacao": "Primeiro turno",
-   "comissaoAtual": "Comissão de Orçamento e Finanças Públicas",
-   "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-12-15",
+   "comissaoAtual": null,
+   "faseAtual": "Apreciação em Plenário",
+   "prazoComissao": null,
    "quorum": "2/3 dos membros da Câmara (28)",
    "emendas": "Visualizar emendas relacionadas",
    "operacaoCredito": true,
@@ -976,9 +1062,21 @@
      "orgao": "Comissão de Orçamento e Finanças Públicas",
      "documento": "Comissão de Orçamento e Finanças - Designação de relatoria: vereador Diego Sanches - Primeiro turno",
      "data": "2026-11-18"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Relatoria: vereador Diego Sanches - Parecer inicial",
+     "data": "2026-11-26"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Aprovação do parecer - Concluso em Primeiro turno",
+     "data": "2026-11-27"
     }
    ],
-   "assinaturaEventos": "37dfa665abee4969f2a10785bd3846bb49527343",
+   "assinaturaEventos": "747a30f4d5e2c04d2d7c970ac86494de1ec54530",
    "emTramitacao": true
   },
   {
@@ -1221,7 +1319,7 @@
    "situacao": "Primeiro turno",
    "comissaoAtual": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
    "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-11-23",
+   "prazoComissao": "2026-12-01",
    "quorum": "2/3 dos membros da Câmara (28)",
    "emendas": "Visualizar emendas relacionadas",
    "operacaoCredito": true,
@@ -1300,9 +1398,21 @@
      "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
      "documento": "Comissão de Mobilidade Urbana - Designação de relatoria: vereador Braulio Lara - Primeiro turno",
      "data": "2026-11-19"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
+     "documento": "Comissão de Mobilidade Urbana - Relatoria: vereador Braulio Lara - Parecer inicial",
+     "data": "2026-11-25"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
+     "documento": "Comissão de Mobilidade Urbana - Rejeição do parecer - Designação de nova relatoria: vereador  Reinaldinho - Primeiro turno",
+     "data": "2026-11-26"
     }
    ],
-   "assinaturaEventos": "ef375ac6f82205bda581e280b2a530e7e0169ad6",
+   "assinaturaEventos": "4ba9fa28aaada63c760cd26f15c513047eddc32b",
    "emTramitacao": true
   },
   {
@@ -1556,9 +1666,15 @@
      "orgao": "Comissão de Direitos Humanos, Habitação, Igualdade Racial e Defesa do Consumidor",
      "documento": "Comissão de Direitos Humanos - Aprovação do parecer - Primeiro turno",
      "data": "2026-11-24"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Administração Pública e Segurança Pública",
+     "documento": "Comissão de Administração Pública - Designação de relatoria: vereador Sargento Jalyson - Primeiro turno",
+     "data": "2026-11-26"
     }
    ],
-   "assinaturaEventos": "6ae412e535af805b6264d72d9efcb7e63be28f4f",
+   "assinaturaEventos": "bb9770667ca4598e51608dfee40939c87e52fd2e",
    "emTramitacao": true
   },
   {
