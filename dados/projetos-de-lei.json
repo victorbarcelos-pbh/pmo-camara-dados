@@ -1,14 +1,58 @@
 {
  "versao": 1,
- "geradoEm": "2026-11-30T13:37:43Z",
+ "geradoEm": "2026-12-07T13:20:57Z",
  "fonte": "https://www.cmbh.mg.gov.br",
  "totais": {
-  "tramitando": 33,
+  "tramitando": 34,
   "operacoesCredito": 17,
-  "fichas": 45
+  "fichas": 46
  },
  "erros": [],
  "projetos": [
+  {
+   "idCamara": "2c907f76a1e3a5a801a1f4e0b4a91e2c",
+   "chave": "PL 1007/2026",
+   "numero": 1007,
+   "ano": 2026,
+   "ementa": "Institui o Programa de Incentivo à Regularização de Infrações Ambientais.",
+   "assunto": "Criação, programa, objetivo, regularização, infração, multa, penalidade, concessão, desconto, conversão, prestação de serviço, abastecimento, administração direta, administração indireta, meio ambiente, fiscalização, recuperação, vegetação, água, recurso hídrico, flora, fauna, manutenção, área verde, educação ambiental, prevenção, requisito, obrigatoriedade, valor, percentual, [ Programa de Incentivo a Regularização de Infrações Ambientais – Piria. Termo de Reconhecimento, Composição e Dação em Pagamento de Multas Ambientais – TRCDMA ].",
+   "autoria": "Executivo: Mensagem nº 39, de 18/11/2026",
+   "mensagem": "39/2026",
+   "publicadoEm": "2026-12-04",
+   "estado": "TRAMITANDO",
+   "situacao": "Primeiro turno",
+   "comissaoAtual": "Comissão de Legislação e Justiça",
+   "faseAtual": "Apreciação pela Comissão/Mesa",
+   "prazoComissao": "2027-02-05",
+   "quorum": "maioria dos presentes",
+   "emendas": "Não há",
+   "operacaoCredito": false,
+   "leiResultante": null,
+   "sancionadaEm": null,
+   "url": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/1007/2026",
+   "eventos": [
+    {
+     "fase": "Autuação",
+     "orgao": null,
+     "documento": "Inicial",
+     "data": "2026-12-04"
+    },
+    {
+     "fase": "Autuação",
+     "orgao": null,
+     "documento": "Instrução",
+     "data": "2026-12-04"
+    },
+    {
+     "fase": "Autuação",
+     "orgao": null,
+     "documento": "Despacho de recebimento",
+     "data": "2026-12-04"
+    }
+   ],
+   "assinaturaEventos": "2dd3de4b8948bc307c6cc0f26d0abc5aeb5ae57c",
+   "emTramitacao": true
+  },
   {
    "idCamara": "2c907f76a10b76cd01a1ace1072f0348",
    "chave": "PL 998/2026",
@@ -153,9 +197,9 @@
    "publicadoEm": "2026-11-25",
    "estado": "TRAMITANDO",
    "situacao": "Turno único",
-   "comissaoAtual": null,
-   "faseAtual": "Aguarda emenda - 5 dias úteis",
-   "prazoComissao": null,
+   "comissaoAtual": "Comissão de Legislação e Justiça",
+   "faseAtual": "Apreciação pela Comissão/Mesa",
+   "prazoComissao": "2027-02-04",
    "quorum": "maioria dos presentes",
    "emendas": "Não há",
    "operacaoCredito": false,
@@ -384,10 +428,10 @@
    "mensagem": "29/2026",
    "publicadoEm": "2026-10-26",
    "estado": "TRAMITANDO",
-   "situacao": "Turno único",
+   "situacao": "Em redação final",
    "comissaoAtual": null,
-   "faseAtual": "Apreciação em Plenário",
-   "prazoComissao": null,
+   "faseAtual": "Redação Final",
+   "prazoComissao": "2027-02-05",
    "quorum": "maioria dos presentes",
    "emendas": "Exibir emendas relacionadas",
    "operacaoCredito": false,
@@ -460,9 +504,15 @@
      "orgao": "Comissão de Orçamento e Finanças Públicas",
      "documento": "Comissão de Orçamento e Finanças - Aprovação do parecer - Concluso em turno único",
      "data": "2026-11-27"
+    },
+    {
+     "fase": "Apreciação em Plenário",
+     "orgao": null,
+     "documento": "Decisão e ocorrências: rejeitadas as Emendas 13 e 14 em votação destacada. Aprovadas as Emendas 1 a 12 e 15 a 17 em votação destacada e o parecer da Comissão de Orçamento e Finanças Públicas na parte não destacada. Turno único",
+     "data": "2026-12-02"
     }
    ],
-   "assinaturaEventos": "c103e2f4b7728298530c685849119dc49ae18e02",
+   "assinaturaEventos": "fb34f6f47473a25efe556b823a6b003d0a589b16",
    "emTramitacao": true
   },
   {
@@ -476,9 +526,9 @@
    "mensagem": "28/2026",
    "publicadoEm": "2026-10-26",
    "estado": "TRAMITANDO",
-   "situacao": "Turno único",
+   "situacao": "Em redação final",
    "comissaoAtual": null,
-   "faseAtual": "Apreciação em Plenário",
+   "faseAtual": "Procedimentos internos de redação",
    "prazoComissao": null,
    "quorum": "maioria dos presentes",
    "emendas": "Exibir emendas relacionadas",
@@ -570,9 +620,15 @@
      "orgao": "Comissão de Orçamento e Finanças Públicas",
      "documento": "Comissão de Orçamento e Finanças - Aprovação do parecer de relatoria da vereadora Marilda Portela - Concluso em turno único",
      "data": "2026-11-27"
+    },
+    {
+     "fase": "Apreciação em Plenário",
+     "orgao": null,
+     "documento": "Decisão e ocorrências: Rejeitado o bloco de emendas referente ao Req. 949/26 em votação destacada. Aprovados o bloco de emendas referente ao Req. 950/26 em votação destacada e o parecer da Comissão de Orçamento e Finanças Públicas na parte não destacada. Turno único.",
+     "data": "2026-12-02"
     }
    ],
-   "assinaturaEventos": "eede7a3c2e38b6fcf17494e78c9f9e3393354a35",
+   "assinaturaEventos": "e79b393d36e7fdd054a0aded450b4f345fae82fa",
    "emTramitacao": true
   },
   {
@@ -587,11 +643,11 @@
    "publicadoEm": "2026-10-07",
    "estado": "TRAMITANDO",
    "situacao": "Primeiro turno",
-   "comissaoAtual": "Comissão de Legislação e Justiça",
+   "comissaoAtual": "Comissão de Administração Pública e Segurança Pública",
    "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-11-24",
+   "prazoComissao": "2027-02-03",
    "quorum": "2/3 dos membros da Câmara (28)",
-   "emendas": "Não há",
+   "emendas": "Visualizar emendas relacionadas",
    "operacaoCredito": false,
    "leiResultante": null,
    "sancionadaEm": null,
@@ -620,9 +676,21 @@
      "orgao": "Comissão de Legislação e Justiça",
      "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Primeiro turno",
      "data": "2026-10-13"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Relatoria: vereador Uner Augusto - Parecer inicial",
+     "data": "2026-11-30"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Aprovação do parecer - Primeiro turno",
+     "data": "2026-12-01"
     }
    ],
-   "assinaturaEventos": "b3be6d4114daeb889c2c46ce2951a59cdd206ee5",
+   "assinaturaEventos": "b2bd5a49612d8cb10ebcf98b0a5dc20107551fc1",
    "emTramitacao": true
   },
   {
@@ -639,7 +707,7 @@
    "situacao": "Primeiro turno",
    "comissaoAtual": "Comissão de Legislação e Justiça",
    "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-11-24",
+   "prazoComissao": "2027-02-02",
    "quorum": "2/3 dos membros da Câmara (28)",
    "emendas": "Não há",
    "operacaoCredito": true,
@@ -670,9 +738,27 @@
      "orgao": "Comissão de Legislação e Justiça",
      "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Primeiro turno",
      "data": "2026-10-13"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Relatoria: vereador Uner Augusto - Proposta de diligência inicial",
+     "data": "2026-11-30"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Aprovação da proposta de diligência - Primeiro turno",
+     "data": "2026-12-01"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Of. 14931/26. Encaminhamento de Proposta de Diligência",
+     "data": "2026-12-04"
     }
    ],
-   "assinaturaEventos": "b3be6d4114daeb889c2c46ce2951a59cdd206ee5",
+   "assinaturaEventos": "898a606b0f967dab16e4400f8e02f25c886cda0e",
    "emTramitacao": true
   },
   {
@@ -1319,7 +1405,7 @@
    "situacao": "Primeiro turno",
    "comissaoAtual": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
    "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-12-01",
+   "prazoComissao": "2026-12-10",
    "quorum": "2/3 dos membros da Câmara (28)",
    "emendas": "Visualizar emendas relacionadas",
    "operacaoCredito": true,
@@ -1410,9 +1496,21 @@
      "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
      "documento": "Comissão de Mobilidade Urbana - Rejeição do parecer - Designação de nova relatoria: vereador  Reinaldinho - Primeiro turno",
      "data": "2026-11-26"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
+     "documento": "Adiamento de apreciação pela Comissão de Mobilidade Urbana",
+     "data": "2026-12-03"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
+     "documento": "Comissão de Mobilidade Urbana - Relatoria: vereador Reinaldinho - Parecer inicial",
+     "data": "2026-12-03"
     }
    ],
-   "assinaturaEventos": "4ba9fa28aaada63c760cd26f15c513047eddc32b",
+   "assinaturaEventos": "06e69df56e6ab557b51ea028e9456f47b4e05850",
    "emTramitacao": true
   },
   {
@@ -1538,9 +1636,15 @@
      "orgao": "Comissão de Direitos Humanos, Habitação, Igualdade Racial e Defesa do Consumidor",
      "documento": "Comissão de Direitos Humanos - Aprovação da proposta de diligência - Primeiro turno",
      "data": "2026-11-24"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Direitos Humanos, Habitação, Igualdade Racial e Defesa do Consumidor",
+     "documento": "Ofs 14477 a 14488/26. Encaminhamento de Proposta de Diligência",
+     "data": "2026-12-02"
     }
    ],
-   "assinaturaEventos": "5aa409c27f253a3c2c4a6c2cb06ef1cb2638b7be",
+   "assinaturaEventos": "0ca2aa73dc764c7c69ed1593272e62214d66ef34",
    "emTramitacao": true
   },
   {
