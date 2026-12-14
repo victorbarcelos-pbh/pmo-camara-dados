@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "geradoEm": "2026-12-07T13:20:57Z",
+ "geradoEm": "2026-12-14T19:10:32Z",
  "fonte": "https://www.cmbh.mg.gov.br",
  "totais": {
   "tramitando": 34,
@@ -92,9 +92,15 @@
      "orgao": null,
      "documento": "Despacho de recebimento",
      "data": "2026-11-25"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Primeiro turno",
+     "data": "2026-12-11"
     }
    ],
-   "assinaturaEventos": "185e0be717f3ef214ba0bc19d69ee239db4ddb2d",
+   "assinaturaEventos": "1a0572821546e9190e0045dcad023cfe632744df",
    "emTramitacao": true
   },
   {
@@ -136,9 +142,21 @@
      "orgao": null,
      "documento": "Despacho de recebimento",
      "data": "2026-11-25"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Primeiro turno",
+     "data": "2026-12-11"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Relatoria: vereador Uner Augusto - Parecer inicial",
+     "data": "2026-12-14"
     }
    ],
-   "assinaturaEventos": "185e0be717f3ef214ba0bc19d69ee239db4ddb2d",
+   "assinaturaEventos": "c17ae5521ee1da3cca79e07ba2c48647ac47bf59",
    "emTramitacao": true
   },
   {
@@ -180,9 +198,15 @@
      "orgao": null,
      "documento": "Despacho de recebimento",
      "data": "2026-11-25"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Primeiro turno",
+     "data": "2026-12-11"
     }
    ],
-   "assinaturaEventos": "185e0be717f3ef214ba0bc19d69ee239db4ddb2d",
+   "assinaturaEventos": "1a0572821546e9190e0045dcad023cfe632744df",
    "emTramitacao": true
   },
   {
@@ -243,7 +267,7 @@
    "situacao": "Primeiro turno",
    "comissaoAtual": "Comissão de Legislação e Justiça",
    "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-12-14",
+   "prazoComissao": "2027-02-11",
    "quorum": "2/3 dos membros da Câmara (28)",
    "emendas": "Não há",
    "operacaoCredito": false,
@@ -268,9 +292,15 @@
      "orgao": null,
      "documento": "Despacho de recebimento",
      "data": "2026-11-17"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereadora Fernanda Pereira Altoé - Primeiro turno",
+     "data": "2026-12-11"
     }
    ],
-   "assinaturaEventos": "37c916f607a6dc526bd24903881bb6f19ff1a117",
+   "assinaturaEventos": "097f23f683eb837069472d29e6453237ebd92b90",
    "emTramitacao": true
   },
   {
@@ -287,7 +317,7 @@
    "situacao": "Primeiro turno",
    "comissaoAtual": "Comissão de Legislação e Justiça",
    "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-12-14",
+   "prazoComissao": "2027-02-11",
    "quorum": "maioria dos membros da Câmara (21)",
    "emendas": "Não há",
    "operacaoCredito": false,
@@ -312,9 +342,15 @@
      "orgao": null,
      "documento": "Despacho de recebimento",
      "data": "2026-11-17"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Primeiro turno",
+     "data": "2026-12-11"
     }
    ],
-   "assinaturaEventos": "37c916f607a6dc526bd24903881bb6f19ff1a117",
+   "assinaturaEventos": "fb1abc567b9ceb3134f59f324c2b1ab4d50735b3",
    "emTramitacao": true
   },
   {
@@ -528,8 +564,8 @@
    "estado": "TRAMITANDO",
    "situacao": "Em redação final",
    "comissaoAtual": null,
-   "faseAtual": "Procedimentos internos de redação",
-   "prazoComissao": null,
+   "faseAtual": "Redação Final",
+   "prazoComissao": "2027-02-10",
    "quorum": "maioria dos presentes",
    "emendas": "Exibir emendas relacionadas",
    "operacaoCredito": false,
@@ -1403,9 +1439,9 @@
    "publicadoEm": "2026-08-26",
    "estado": "TRAMITANDO",
    "situacao": "Primeiro turno",
-   "comissaoAtual": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
+   "comissaoAtual": "Comissão de Orçamento e Finanças Públicas",
    "faseAtual": "Apreciação pela Comissão/Mesa",
-   "prazoComissao": "2026-12-10",
+   "prazoComissao": "2027-02-10",
    "quorum": "2/3 dos membros da Câmara (28)",
    "emendas": "Visualizar emendas relacionadas",
    "operacaoCredito": true,
@@ -1508,9 +1544,27 @@
      "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
      "documento": "Comissão de Mobilidade Urbana - Relatoria: vereador Reinaldinho - Parecer inicial",
      "data": "2026-12-03"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Mobilidade Urbana, Indústria, Comércio e Serviços",
+     "documento": "Comissão de Mobilidade Urbana - Aprovação do parecer - Primeiro turno",
+     "data": "2026-12-10"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Designação de relatoria: vereador Diego Sanches - Primeiro turno",
+     "data": "2026-12-14"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Orçamento e Finanças Públicas",
+     "documento": "Comissão de Orçamento e Finanças - Designação de relatoria: vereador Diego Sanches - Primeiro turno - Republicação para correção do prazo da comissão",
+     "data": "2026-12-14"
     }
    ],
-   "assinaturaEventos": "06e69df56e6ab557b51ea028e9456f47b4e05850",
+   "assinaturaEventos": "f6fe6a05f7ad0d852c7cacb73e8696f8450a692a",
    "emTramitacao": true
   },
   {
@@ -1880,9 +1934,15 @@
      "orgao": "Comissão de Legislação e Justiça",
      "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Segundo turno",
      "data": "2026-10-27"
+    },
+    {
+     "fase": "Apreciação pela Comissão/Mesa",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Relatoria: vereador Uner Augusto - Proposta de diligência inicial",
+     "data": "2026-12-14"
     }
    ],
-   "assinaturaEventos": "91375ea01cec9560ecd95b89617ca525218d4154",
+   "assinaturaEventos": "4493523c7fce529dbb24e19a660134a2fab145ae",
    "emTramitacao": true
   },
   {
@@ -2626,9 +2686,15 @@
      "orgao": "Comissão de Legislação e Justiça",
      "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Redação final",
      "data": "2026-11-16"
+    },
+    {
+     "fase": "Redação Final",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Relatoria: vereador Uner Augusto - Proposta de redação final inicial",
+     "data": "2026-12-14"
     }
    ],
-   "assinaturaEventos": "181cd82c1daf9d16e723f88c53e17a53c728c388",
+   "assinaturaEventos": "073157f53f0470a6209a7488f3429a6153d2d4a4",
    "emTramitacao": true
   },
   {
@@ -2814,9 +2880,15 @@
      "orgao": "Comissão de Legislação e Justiça",
      "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Redação final",
      "data": "2026-11-16"
+    },
+    {
+     "fase": "Redação Final",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Relatoria: vereador Uner Augusto - Proposta de redação final inicial",
+     "data": "2026-12-14"
     }
    ],
-   "assinaturaEventos": "9fa1e3c2284121cff5e03b935b751b757f82ccfe",
+   "assinaturaEventos": "95df13da2d14eb4993cb3738f9e05b607ba3062d",
    "emTramitacao": true
   },
   {
@@ -2832,8 +2904,8 @@
    "estado": "TRAMITANDO",
    "situacao": "Em redação final",
    "comissaoAtual": null,
-   "faseAtual": "Procedimentos internos de redação",
-   "prazoComissao": null,
+   "faseAtual": "Redação Final",
+   "prazoComissao": "2027-02-11",
    "quorum": "maioria dos membros da Câmara (21)",
    "emendas": "Visualizar emendas relacionadas",
    "operacaoCredito": false,
@@ -3988,9 +4060,15 @@
      "orgao": "Comissão de Legislação e Justiça",
      "documento": "Comissão de Legislação e Justiça - Designação de relatoria: vereador Uner Augusto - Redação final",
      "data": "2026-11-16"
+    },
+    {
+     "fase": "Redação Final",
+     "orgao": "Comissão de Legislação e Justiça",
+     "documento": "Comissão de Legislação e Justiça - Relatoria: vereador Uner Augusto - Proposta de redação final inicial",
+     "data": "2026-12-14"
     }
    ],
-   "assinaturaEventos": "870e81e3eabc97ed606e4897ef09db792022eb4e",
+   "assinaturaEventos": "97522ed2faaad531a3a5e050cbbf65f48de83d22",
    "emTramitacao": true
   },
   {
